@@ -23,12 +23,13 @@
 
 command |        description       |  example
 --------|--------------------------|---------------------------
+pwd     | print working directory  | pwd
+cd      | change directory         | cd basics
+cp      | copy file or directory   | cp ex2.cpp ex3.cpp
+mv      | move file or directory   | mv hello.cpp bye.cpp
 rm      | remove file or directory | rm a.out
 mkdir   | make directory           | mkdir basics
-cd      | change directory         | cd basics
-pwd     | print working directory  | pwd
 rmdir   | remove directory         | rmdir basics
-cp      | copy file or directory   | cp ex2.cpp ex3.cpp
 
 
 Special symbols:
