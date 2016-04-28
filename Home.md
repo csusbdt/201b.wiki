@@ -1,3 +1,8 @@
+## Contact Info
+
+* dturner@csusb.edu
+* Office hours: Mon/Wed 1:30 - 5:30 (Find me in JB 358 or JB 340.)
+
 ## TODO
 
 * Create a free [Cloud9](http://c9.io) account.
