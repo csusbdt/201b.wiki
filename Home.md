@@ -15,13 +15,14 @@
 
 ## UNIX Commands to Know
 
-command | description
---------|-------------------------
-rm      | remove file or directory
-mkdir   | make directory
-cd      | change directory
-pwd     | print working directory
-rmdir   | remove directory
+command |        description       |  example
+--------|--------------------------|---------------------------
+rm      | remove file or directory | rm a.out
+mkdir   | make directory           | mkdir basics
+cd      | change directory         | cd basics
+pwd     | print working directory  | pwd
+rmdir   | remove directory         | rmdir basics
+cp      | copy file or directory   | cp ex2.cpp ex3.cpp
 
 
 Special symbols:
