@@ -3,7 +3,7 @@
 * Create a free [Cloud9](http://c9.io) account.
 * Create a workspace named b201 and share with _csusbdt_.  (Give me R+W permissions.)
 * Practice UNIX commands given below.
-
+* Do problems 2 through 9 in [the Basics assignment](https://github.com/csusbdt/201-2016-spring/wiki/Basics).
 
 ## UNIX Commands to Know
 
