@@ -22,3 +22,5 @@ symbol |       meaning     | example
    .   | current directory | ./a.out
   ..   | parent directory  | cd ..
    ~   | home directory    | rm ~/a.out
+
+Optionally, complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
