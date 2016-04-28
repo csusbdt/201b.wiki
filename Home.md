@@ -15,13 +15,14 @@
 
 ## UNIX Commands to Know
 
-~~~
-rm -- remove file or directory
-mkdir -- make directory
-cd -- change directory
-pwd -- print working directory
-rmdir -- remove directory
-~~~
+command | description
+--------|-------------------------
+rm      | remove file or directory
+mkdir   | make directory
+cd      | change directory
+pwd     | print working directory
+rmdir   | remove directory
+
 
 Special symbols:
 
