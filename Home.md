@@ -9,6 +9,8 @@
 * Create a free [Cloud9](http://c9.io) account.
 * Create a workspace named b201 and share with _soniaperez_ and _csusbdt_.  (Give us R+W permissions.)
 * Practice UNIX commands given below.
+* L1: Lab 1 is done.
+* L2: Submit hardcopy of Lab 2 on Tuesday, May 3.
 * L3: Do problems 2 through 9 in [the Basics assignment](https://github.com/csusbdt/201-2016-spring/wiki/Basics).  Put your solutions in a folder named _Basics_ in your Cloud9 workspace.  Due Date: Thursday, May 5.
 * L4: Do [the Algorithms assignment](https://github.com/csusbdt/201-2016-spring/wiki/Algorithms). Put your solutions in a folder named _Algorithms_ in your Cloud9 workspace.  Due Date: Thursday, May 12.
 * L5: Do [the Arrays assignment](https://github.com/csusbdt/201-2016-spring/wiki/Arrays). Put your solutions in a folder named _Arrays_ in your Cloud9 workspace.  Due Date: Thursday, May 19.
