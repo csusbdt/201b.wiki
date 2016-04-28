@@ -11,7 +11,7 @@
 * Practice UNIX commands given below.
 * Do problems 2 through 9 in [the Basics assignment](https://github.com/csusbdt/201-2016-spring/wiki/Basics).  Put your solutions in a folder named _Basics_ in your Cloud9 workspace.  Due Date: Thursday, May 5.
 * Do [the Algorithms assignment](https://github.com/csusbdt/201-2016-spring/wiki/Algorithms). Put your solutions in a folder named _Algorithms_ in your Cloud9 workspace.  Due Date: Thursday, May 12.
-
+* Do [the Arrays assignment](https://github.com/csusbdt/201-2016-spring/wiki/Arrays). Put your solutions in a folder named _Arrays_ in your Cloud9 workspace.  Due Date: Thursday, May 19.
 
 ## UNIX Commands to Know
 
