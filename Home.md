@@ -2,6 +2,7 @@
 
 * dturner@csusb.edu
 * Office hours: Mon/Wed 1:30 - 5:30 (Find me in JB 358 or JB 340.)
+* TA: peres339@coyote.csusb.edu
 
 ## TODO
 
