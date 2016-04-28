@@ -1,7 +1,8 @@
 ## TODO
 
-* Create a free [Cloud9](http://c9.io) account 
-* Practice UNIX commands given below
+* Create a free [Cloud9](http://c9.io) account.
+* Create a workspace named b201 and share with _csusbdt_.  (Give me R+W permissions.)
+* Practice UNIX commands given below.
 
 
 ## UNIX Commands to Know
