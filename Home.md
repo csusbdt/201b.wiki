@@ -8,7 +8,7 @@
 ## TO DO
 
 * Create a free [Cloud9](http://c9.io) account.
-* Create a workspace named b201 and share with _soniaperez_ and _csusbdt_.  (Give us R+W permissions.)
+* Create a workspace named b201 using the blank template and share with _soniaperez_ and _csusbdt_.  (Give us R+W permissions.)
 * Practice [[UNIX commands]].
 
 Assignment |        Instructions        | Deadline
