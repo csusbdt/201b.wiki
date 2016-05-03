@@ -5,7 +5,7 @@
 * TA: peres339@coyote.csusb.edu, Tues 11:30 - 1:20 JB 358
 * [Grade Sheet](https://docs.google.com/spreadsheets/d/1SRytlICuzytpEFrrDJ_2X6ebP1O0gznytULmL1d5yPU/pubhtml?gid=1&single=true)
 
-## TODO
+## TO DO
 
 * Create a free [Cloud9](http://c9.io) account.
 * Create a workspace named b201 and share with _soniaperez_ and _csusbdt_.  (Give us R+W permissions.)
