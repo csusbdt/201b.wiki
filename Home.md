@@ -13,6 +13,11 @@
 * Create a workspace named b201 using the blank template and share with _soniaperez_ and _csusbdt_.  (Give us R+W permissions.)
 * Practice [[UNIX commands]].
 
+## Lectures
+
+* [May 12: C++ arrays for beginners](https://youtu.be/4wro_7GHOdU)
+
+
 Assignment |        Instructions        | Deadline
 -----------|----------------------------|----------------
  L1        | Lab 1 is done.             |
