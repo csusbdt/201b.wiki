@@ -15,7 +15,7 @@
 
 ## Lectures
 
-* [May 10: Test-driven development of C++ functions](https://youtu.be/P9QaQZ54cAs)
+* [May 10: Lecture on C++ functions](https://youtu.be/JOCfoSenyyQ)
 * [May 12: Intro to C++ arrays](https://youtu.be/UQbp8hroVjI)
 
 
