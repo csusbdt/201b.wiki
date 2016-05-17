@@ -17,6 +17,7 @@
 
 * [May 10: Lecture on C++ functions](https://youtu.be/JOCfoSenyyQ)
 * [May 12: Intro to C++ arrays](https://youtu.be/UQbp8hroVjI)
+* [May 17: Exam prep](https://youtu.be/FKJJQZPoRZQ)
 
 
 Assignment |        Instructions        | Deadline
