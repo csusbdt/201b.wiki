@@ -27,7 +27,7 @@ Assignment |        Instructions        | Deadline
  L3        | Do problems 2 through 9 in [the Basics assignment](https://github.com/csusbdt/201-2016-spring/wiki/Basics).  Put your solutions in a folder named _Basics_ in your Cloud9 workspace. | Tuesday, May 10
  L4        | Do [the Algorithms assignment](https://github.com/csusbdt/201-2016-spring/wiki/Algorithms). Put your solutions in a folder named _Algorithms_ in your Cloud9 workspace. | Thursday, May 12
  L5        | Do [the Arrays assignment](https://github.com/csusbdt/201-2016-spring/wiki/Arrays). Put your solutions in a folder named _Arrays_ in your Cloud9 workspace. | Thursday, May 19
- E1        | Exam 1 | Tuesday, May 24
+ E1        | Exam 1 <br>[some example problems](https://github.com/csusbdt/201-2016-spring/wiki/Exam-1) | Tuesday, May 24
  L6        | Do [the Searching assignment](https://github.com/csusbdt/201-2016-spring/wiki/Searching). Put your solutions in a folder named _Searching_ in your Cloud9 workspace. | Thursday, May 26
  L7        | Do [the Vectors assignment](https://github.com/csusbdt/201-2016-spring/wiki/Vectors). Put your solutions in a folder named _Vectors_ in your Cloud9 workspace. | Thursday, June 2.
  L8        | Do [the Classes assignment](https://github.com/csusbdt/201-2016-spring/wiki/Classes). Put your solutions in a folder named _Classes_ in your Cloud9 workspace. | Thursday, June 9
