@@ -19,6 +19,7 @@
 * [May 12: Intro to C++ arrays](https://youtu.be/UQbp8hroVjI)
 * [May 17: Exam prep](https://youtu.be/FKJJQZPoRZQ)
 * [May 19: 2D arrays and binary search](https://youtu.be/xblAvkIRKAk)
+* [May 26: Vectors](https://youtu.be/Y4Em6LZEPlk)
 
 
 Assignment |        Instructions        | Deadline
