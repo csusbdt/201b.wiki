@@ -6,6 +6,7 @@
 * [Grade Sheet](https://docs.google.com/spreadsheets/d/1SRytlICuzytpEFrrDJ_2X6ebP1O0gznytULmL1d5yPU/pubhtml?gid=1&single=true)
 * [CSE 201, Fall 2015](http://csusbdt.github.io/201/)
 * [CSE 201a, Spring 2016](https://github.com/csusbdt/201-2016-spring/wiki)
+* Final Exam: Thursday, June 16, 10:00 - 11:50 AM
 
 ## TO DO
 
