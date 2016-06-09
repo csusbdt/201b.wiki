@@ -24,7 +24,8 @@
 * [May 26: Vectors](https://youtu.be/Y4Em6LZEPlk)
 * [May 31: Classes](https://youtu.be/nLpnR8sdFk0)
 * [June 2: Review of classes and binary search](https://youtu.be/0INckoiaLrM)
-* [June 7: Review for final](https://youtu.be/Jec-KHfG0sM)
+* [June 7: Midterm solutions](https://youtu.be/Jec-KHfG0sM)
+* [June 9: Midterm continued, classes](https://youtu.be/qB0Tj_fgaoM)
 
 Assignment |        Instructions        | Deadline
 -----------|----------------------------|----------------
